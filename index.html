@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thamilselvan P - Computer Science Engineering Student | Java Developer | Spring Boot Enthusiast | Portfolio" />
+  <meta name="keywords" content="Thamilselvan P, Java Developer, Spring Boot, Portfolio, CSE Student, Full Stack, Machine Learning" />
+  <meta name="author" content="Thamilselvan P" />
+  <meta property="og:title" content="Thamilselvan P | Portfolio" />
+  <meta property="og:description" content="Computer Science Engineering Student | Java Developer | Spring Boot Enthusiast" />
+  <meta property="og:type" content="website" />
+  <title>Thamilselvan P | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">Loading...</span>
+    </div>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">&lt;Thamilselvan<span>/</span>&gt;</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#coding" class="nav-link">Coding</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <a href="Thamil Updated Resume (1).pdf" download class="btn-resume"><i class="fas fa-download"></i> Resume</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-image-wrap">
+        <div class="hero-image-ring"></div>
+        <img src="profile.jpeg" alt="Thamilselvan P" class="hero-image" id="heroImg" />
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">👋 Hello, I'm</p>
+        <h1 class="hero-name">Thamilselvan P</h1>
+        <div class="hero-title-wrap">
+          <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-tagline">Passionate about building scalable software solutions, solving real-world problems through technology, and continuously improving my development and problem-solving skills.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-code"></i> View Projects</a>
+          <a href="Thamil Updated Resume (1).pdf" download class="btn btn-secondary"><i class="fas fa-download"></i> Download Resume</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/THAMILSELVAN2006-git" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/thamilselvan-panjavarnam-306845333/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://leetcode.com/u/thamil_006_d/" target="_blank" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+          <a href="mailto:thamilselvan.p2024cse@sece.ac.in" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint"><span></span></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-img-wrap glass">
+          <img src="profile.jpeg" alt="Thamilselvan P" class="about-img" />
+          <div class="about-badge"><i class="fas fa-graduation-cap"></i> CSE Student</div>
+        </div>
+        <div class="about-content">
+          <p class="about-text">I am a Computer Science Engineering student at <strong>Sri Eshwar College of Engineering</strong> with a strong interest in Software Development, Java Backend Development, Data Structures &amp; Algorithms, and Machine Learning. I enjoy building real-world applications using Spring Boot, Java, Python, and modern web technologies. My goal is to leverage technology to create impactful solutions while continuously improving my technical expertise and problem-solving abilities.</p>
+          <div class="about-stats">
+            <div class="stat-card glass">
+              <span class="stat-num" data-count="150">0</span><span>+</span>
+              <p>LeetCode Problems</p>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num" data-count="1150">0</span><span>+</span>
+              <p>Skillrack Problems</p>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num" data-count="4">0</span><span>+</span>
+              <p>Projects Built</p>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num" data-count="6">0</span><span>+</span>
+              <p>Certifications</p>
+            </div>
+          </div>
+          <div class="about-info">
+            <div><i class="fas fa-university"></i><span>Sri Eshwar College of Engineering</span></div>
+            <div><i class="fas fa-map-marker-alt"></i><span>Tamil Nadu, India</span></div>
+            <div><i class="fas fa-envelope"></i><span>thamilselvan.p2024cse@sece.ac.in</span></div>
+            <div><i class="fas fa-phone"></i><span>+91 6380702606</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">My <span>Education</span></h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge">2024 – 2028</div>
+            <h3>B.E Computer Science and Engineering</h3>
+            <h4><i class="fas fa-university"></i> Sri Eshwar College of Engineering</h4>
+            <div class="timeline-score"><i class="fas fa-star"></i> CGPA: <strong>8.14</strong></div>
+            <p>Focused on software development, data structures, algorithms, machine learning, and backend development with Java and Spring Boot.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"><i class="fas fa-school"></i></div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge">2021 – 2022</div>
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <h4><i class="fas fa-school"></i> Kuilapalayam Higher Secondary School</h4>
+            <div class="timeline-score"><i class="fas fa-star"></i> Score: <strong>91.3%</strong></div>
+            <p>Completed HSC with strong academic performance in Science stream.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-book"></i></div>
+          <div class="timeline-card glass">
+            <div class="timeline-badge">2019 – 2020</div>
+            <h3>Secondary School Leaving Certificate (SSLC)</h3>
+            <h4><i class="fas fa-school"></i> Kuilapalayam Higher Secondary School</h4>
+            <div class="timeline-score"><i class="fas fa-star"></i> Score: <strong>89.6%</strong></div>
+            <p>Completed SSLC with distinction and strong foundation in core subjects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><div class="skill-info"><span>Java</span><span>90%</span></div><div class="bar"><div class="bar-fill" data-width="90"></div></div></div>
+            <div class="skill-bar"><div class="skill-info"><span>Python</span><span>80%</span></div><div class="bar"><div class="bar-fill" data-width="80"></div></div></div>
+            <div class="skill-bar"><div class="skill-info"><span>C</span><span>75%</span></div><div class="bar"><div class="bar-fill" data-width="75"></div></div></div>
+            <div class="skill-bar"><div class="skill-info"><span>C++</span><span>75%</span></div><div class="bar"><div class="bar-fill" data-width="75"></div></div></div>
+            <div class="skill-bar"><div class="skill-info"><span>JavaScript</span><span>70%</span></div><div class="bar"><div class="bar-fill" data-width="70"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-palette"></i> Frontend</h3>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">ReactJS</span>
+          </div>
+          <h3 style="margin-top:1.5rem"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-tags">
+            <span class="tag">Spring Boot</span>
+            <span class="tag">NodeJS</span>
+            <span class="tag">ExpressJS</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-database"></i> Database</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag">MongoDB</span>
+          </div>
+          <h3 style="margin-top:1.5rem"><i class="fas fa-tools"></i> Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">Postman</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Vercel</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <h3><i class="fas fa-brain"></i> Core Subjects</h3>
+          <div class="skill-tags">
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Object Oriented Programming</span>
+            <span class="tag">DBMS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass" data-category="ml">
+          <div class="project-icon"><i class="fas fa-brain"></i></div>
+          <div class="project-content">
+            <h3>Sentiment Analyzer</h3>
+            <p>Classifies text into positive, negative, or neutral sentiments using NLP techniques and ML models. Includes TF-IDF vectorization and a Flask-based interface for real-time predictions.</p>
+            <div class="project-tags">
+              <span>Python</span><span>NLP</span><span>ML</span><span>Flask</span><span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/THAMILSELVAN2006-git/Sentiment_Analyser.git" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-category="fullstack">
+          <div class="project-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="project-content">
+            <h3>CareerConnect</h3>
+            <p>A recruitment and job portal platform designed to connect job seekers and recruiters with efficient application management and job tracking functionalities.</p>
+            <div class="project-tags">
+              <span>Full Stack</span><span>Job Portal</span><span>Recruitment</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/THAMILSELVAN2006-git/Job-portal.git" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-category="ml">
+          <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+          <div class="project-content">
+            <h3>Blood Donation & Matching System</h3>
+            <p>Streamlines donor-recipient matching during emergencies using ML (KNN) for donor eligibility prediction and matching based on blood group and location.</p>
+            <div class="project-tags">
+              <span>Python</span><span>ML</span><span>KNN</span><span>Web</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/THAMILSELVAN2006-git/Blood-Donation-Directory.git" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass" data-category="web">
+          <div class="project-icon"><i class="fas fa-tasks"></i></div>
+          <div class="project-content">
+            <h3>Placement Preparation Tracker</h3>
+            <p>Helps students track coding practice, aptitude preparation, interview progress, and placement readiness in one comprehensive web application.</p>
+            <div class="project-tags">
+              <span>Web App</span><span>Tracker</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/THAMILSELVAN2006-git/Placemet-tracker.git" target="_blank" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="https://placemet-tracker-cefx.vercel.app" target="_blank" class="project-link demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2 class="section-title">My <span>Certifications</span></h2>
+      <div class="cert-grid">
+        <div class="cert-card glass"><div class="cert-icon"><i class="fas fa-certificate"></i></div><div class="cert-info"><h4>IIT Bombay C++ Training</h4><span>IIT Bombay</span></div></div>
+        <div class="cert-card glass"><div class="cert-icon"><i class="fas fa-certificate"></i></div><div class="cert-info"><h4>IIT Bombay C Training</h4><span>IIT Bombay</span></div></div>
+        <div class="cert-card glass"><div class="cert-icon"><i class="fas fa-certificate"></i></div><div class="cert-info"><h4>Mastering DSA using C and C++</h4><span>Udemy</span></div></div>
+        <div class="cert-card glass"><div class="cert-icon"><i class="fas fa-certificate"></i></div><div class="cert-info"><h4>Python for Beginners</h4><span>Online Course</span></div></div>
+        <div class="cert-card glass"><div class="cert-icon"><i class="fas fa-certificate"></i></div><div class="cert-info"><h4>SQL for Beginners</h4><span>Online Course</span></div></div>
+        <div class="cert-card glass"><div class="cert-icon"><i class="fas fa-certificate"></i></div><div class="cert-info"><h4>Complete Java Programmer: From Scratch to Advanced</h4><span>Udemy</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coding Profiles Section -->
+  <section id="coding" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Coding <span>Profiles</span></h2>
+      <div class="coding-grid">
+
+        <a href="https://leetcode.com/u/thamil_006_d/" target="_blank" class="coding-card glass">
+          <div class="coding-logo leetcode"><i class="fas fa-code"></i></div>
+          <div class="coding-info">
+            <h3>LeetCode</h3>
+            <p class="coding-handle">@thamil_006_d</p>
+            <div class="coding-stat"><span class="coding-num">150+</span><span>Problems Solved</span></div>
+          </div>
+          <i class="fas fa-external-link-alt coding-arrow"></i>
+        </a>
+
+        <a href="https://www.skillrack.com/faces/resume.xhtml?id=515102&key=9f4d1b2b20928d0d0c1d6c9715cbe034252e1301" target="_blank" class="coding-card glass">
+          <div class="coding-logo skillrack"><i class="fas fa-laptop-code"></i></div>
+          <div class="coding-info">
+            <h3>Skillrack</h3>
+            <p class="coding-handle">ID: 515102</p>
+            <div class="coding-stat"><span class="coding-num">1150+</span><span>Problems Solved</span></div>
+          </div>
+          <i class="fas fa-external-link-alt coding-arrow"></i>
+        </a>
+
+        <a href="https://www.hackerrank.com/profile/thamilselvan_p21" target="_blank" class="coding-card glass">
+          <div class="coding-logo hackerrank"><i class="fab fa-hackerrank"></i></div>
+          <div class="coding-info">
+            <h3>HackerRank</h3>
+            <p class="coding-handle">@thamilselvan_p21</p>
+            <div class="coding-stat"><span class="coding-num">Active</span><span>Profile</span></div>
+          </div>
+          <i class="fas fa-external-link-alt coding-arrow"></i>
+        </a>
+
+        <a href="https://github.com/THAMILSELVAN2006-git" target="_blank" class="coding-card glass">
+          <div class="coding-logo github"><i class="fab fa-github"></i></div>
+          <div class="coding-info">
+            <h3>GitHub</h3>
+            <p class="coding-handle">@THAMILSELVAN2006-git</p>
+            <div class="coding-stat"><span class="coding-num">4+</span><span>Repositories</span></div>
+          </div>
+          <i class="fas fa-external-link-alt coding-arrow"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/thamilselvan-panjavarnam-306845333/" target="_blank" class="coding-card glass">
+          <div class="coding-logo linkedin"><i class="fab fa-linkedin"></i></div>
+          <div class="coding-info">
+            <h3>LinkedIn</h3>
+            <p class="coding-handle">Thamilselvan Panjavarnam</p>
+            <div class="coding-stat"><span class="coding-num">Connect</span><span>with me</span></div>
+          </div>
+          <i class="fas fa-external-link-alt coding-arrow"></i>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <h2 class="section-title">My <span>Achievements</span></h2>
+      <div class="achievements-grid">
+        <div class="achievement-card glass">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <h3>150+ LeetCode Problems</h3>
+          <p>Solved over 150 algorithmic problems on LeetCode, strengthening DSA and problem-solving skills.</p>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+          <h3>1150+ Skillrack Problems</h3>
+          <p>Completed 1150+ programming challenges on Skillrack demonstrating consistent coding discipline.</p>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon"><i class="fas fa-project-diagram"></i></div>
+          <h3>Multiple Full Stack & ML Projects</h3>
+          <p>Built several real-world applications spanning Full Stack Web Development and Machine Learning domains.</p>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon"><i class="fas fa-brain"></i></div>
+          <h3>Strong CS Foundation</h3>
+          <p>Solid expertise in DSA, OOP, DBMS, and Backend Development with Java and Spring Boot.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">I'm actively looking for internship and placement opportunities. Whether you have a question, an opportunity, or just want to say hi — feel free to reach out!</p>
+          <div class="contact-cards">
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div><h4>Phone</h4><a href="tel:6380702606">+91 6380702606</a></div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div><h4>Email</h4><a href="mailto:thamilselvan.p2024cse@sece.ac.in">thamilselvan.p2024cse@sece.ac.in</a></div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div><h4>GitHub</h4><a href="https://github.com/THAMILSELVAN2006-git" target="_blank">THAMILSELVAN2006-git</a></div>
+            </div>
+            <div class="contact-item glass">
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/thamilselvan-panjavarnam-306845333/" target="_blank">Thamilselvan Panjavarnam</a></div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject of your message" required />
+            <span class="form-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="nav-logo">&lt;Thamilselvan<span>/</span>&gt;</span>
+        <p>Designed and Developed by <strong>Thamilselvan P</strong> &copy; 2025</p>
+        <div class="footer-socials">
+          <a href="https://github.com/THAMILSELVAN2006-git" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/thamilselvan-panjavarnam-306845333/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:thamilselvan.p2024cse@sece.ac.in" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
